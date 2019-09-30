@@ -9,3 +9,20 @@ Instafeeds is an Instagram clone social media application. Main features include
 * Users can view feeds without sign in
 * Users can't use certain features without signing in (post photo feeds & likes)
 
+### 3. Feeds
+* Logged in users can post photo feeds
+* Logged in users can view a list feeds from other users that they followed
+* Logged in users can edit their existing feeds
+
+### 4.Likes
+* Logged in users can like feeds and comments
+* Like count is displayed on each feed
+
+### 5.User Profile
+* Users have profile page that shows all of their own feeds and the feeds they've been tagged with
+* Users have a private feed list on their own profile
+
+### 6.Search Users
+* Users can search for other users through text to see that user's profile
+
+### 7.Production README
