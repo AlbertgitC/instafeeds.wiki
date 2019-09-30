@@ -3,5 +3,5 @@ Welcome to the instafeeds wiki!
 # Instafeeds Design Documents
 
 
-* MVP List
+* [MVP List](https://github.com/AlbertgitC/instafeeds/wiki/MVP-List)
 * Schema
