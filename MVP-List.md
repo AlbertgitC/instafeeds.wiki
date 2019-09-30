@@ -20,7 +20,7 @@ Instafeeds is an Instagram clone social media application. Main features include
 
 ### 5.User Profile
 * Users have profile page that shows all of their own feeds and the feeds they've been tagged with
-* Users have a private feed list on their own profile
+* Users can save feeds to private feed list on their own profile
 
 ### 6.Search Users
 * Users can search for other users through text to see that user's profile
