@@ -10,6 +10,8 @@ The following routes, defined in `App`, will render components in main component
   - `Splash`
 - `/login`
   - `SessionForm`
+- `/signup`
+  - `SessionForm`
 - `/feeds`
   - `FeedIndex`
     - `FeedIndexItem`
