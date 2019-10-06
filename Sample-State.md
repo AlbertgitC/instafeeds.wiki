@@ -6,7 +6,8 @@
         id: 1,
         imgUrl: "https://something1.jpg",
         body: "something about picture1",
-        authorId: 11
+        authorId: 11,
+        commented: [2]
       },
       2: {
         id: 2,
@@ -28,7 +29,7 @@
       11: {
         id: 11,
         username: "user01albert",
-        email: "user01email@email.com"
+        email: "user01email@email.com",
         authoredFeeds: [1, 3],
         profilePic: "https://user02picture.jpg",
         followers: [25],
@@ -37,7 +38,8 @@
       25: {
         id: 25,
         username: "user02mary",
-        authoredChirpIds: [2],
+        email: "user02email@email.com",
+        authoredFeeds: [2],
         profilePic: "https://user02picture.jpg",
         followers: [11],
         followed: [11]
@@ -46,13 +48,12 @@
     comments: {
       1: {
         id: 1,
-        body: "stuff about feed2"
-        commented: [2],
+        body: "stuff about feed2",
         liked: [4]
       },
       2: {
         id: 2,
-        body: "stuff about comment1"
+        body: "stuff about feed1"
       },
       3: {
         id: 3,
@@ -61,16 +62,20 @@
     }
     likes: {
       1: {
-        likerId: 11
+        likerId: 11,
+        feedId: 2
       },
       2: {
-        likerId: 25
+        likerId: 25,
+        feedId: 2
       },
       3: {
-        likerId: 25
+        likerId: 25,
+        feedId: 3
       },
       4: {
-        likerId: 25
+        likerId: 25,
+        commentId: 1
       }
     }
   },
