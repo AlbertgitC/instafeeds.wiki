@@ -29,14 +29,11 @@ column name|data type|details
 id|integer|not null, primary key
 body|string|not null
 feed_id|integer|not null, indexed, foreign key
-comment_id|integer|not null, indexed, foreign key
 author_id|integer|not null, foreign key
 created_at|datetime|not null
 updated_at|datetime|not null
 * `feed_id` references `feeds`
-* `comment_id` references `comments`
 * `author_id` references `users`
-* index on `[:feed_id, comment_id], unique: true`
 ## `likes`
 column name|data type|details
 :---|:---|:---
