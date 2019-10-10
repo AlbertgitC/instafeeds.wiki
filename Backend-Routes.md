@@ -7,6 +7,7 @@
 * `GET /api/users/:id` - returns single user
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - edits a user info
+* `GET /api/users/:user_id/feeds` - returns all feeds authored by a user
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
@@ -19,10 +20,10 @@
 ### `comments`
 * `GET /api/feeds/:feed_id/comments` - returns comments under a feed
 * `POST /api/feeds/:feed_id/comments` - creates new comment
-* `PATCH /api/feeds/:feed_id/comments/:id` - edits a comment
-* `DELETE /api/feeds/:feed_id/comments/:id` - removes a comment
+* `PATCH /api/comments/:id` - edits a comment
+* `DELETE /api/comments/:id` - removes a comment
 ### `likes`
 * `POST /api/feeds/:feed_id/likes` - like a feed
 * `DELETE /api/feeds/:feed_id/likes` - unlike a feed
-* `POST /api/feeds/:feed_id/comments/:comment_id/likes` - like a comment
-* `DELETE /api/feeds/:feed_id/comments/:comment_id/likes` - unlike a comment
+* `POST /api/comments/:comment_id/likes` - like a comment
+* `DELETE /api/comments/:comment_id/likes` - unlike a comment
