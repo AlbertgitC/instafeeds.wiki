@@ -16,13 +16,13 @@ updated_at|datetime|not null
 column name|data type|details
 :---|:---|:---
 id|integer|not null, primary key
-picture_url|string|not null, unique
 body|string|
 author_id|integer|not null, indexed, foreign key
 created_at|datetime|not null
 updated_at|datetime|not null
 * `author_id` references `users`
 * index on `author_id`
+* `attached :photo`
 ## `comments`
 column name|data type|details
 :---|:---|:---
