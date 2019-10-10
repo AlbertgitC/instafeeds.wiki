@@ -38,15 +38,15 @@ updated_at|datetime|not null
 column name|data type|details
 :---|:---|:---
 id|integer|not null, primary key
-feed_id|integer|not null, indexed, foreign key
-comment_id|integer|not null, indexed, foreign key
+likeable_id|integer|not null, indexed, foreign key
+likeable_type|string|not null, indexed
 author_id|integer|not null, foreign key
 created_at|datetime|not null
 updated_at|datetime|not null
-* `feed_id` references `feeds`
-* `comment_id` references `comments`
+* polymorphic table, `likeable_type` = `feed` or `comment`
+* `likeable_id` references `feeds` or `comments`
 * `author_id` references `users`
-* index on `[:feed_id, comment_id], unique: true`
+* index on `[:likeable_id, :likeable_type, :author_id], unique: true`
 ## `follows`
 column name|data type|details
 :---|:---|:---
