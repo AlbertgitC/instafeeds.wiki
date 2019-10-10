@@ -4,6 +4,7 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users` - returns the user information of displayed feeds and for the User Search feature
+* `GET /api/users/:id` - returns single user
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - edits a user info
 ### `session`
