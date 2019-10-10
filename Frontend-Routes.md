@@ -8,20 +8,18 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components in main component section.
 - `/`
   - `Splash`
+  - `FeedIndex`
+    - `FeedIndexItem`
 - `/login`
   - `SessionForm`
 - `/signup`
   - `SessionForm`
-- `/feeds`
-  - `FeedIndex`
-    - `FeedIndexItem`
 - `/users/:userId`
   - `ProfileComponent`
+  - `FeedForm`
   - `FeedIndex`
     - `FeedIndexItem`
-- `/feeds/new`
-  - `FeedForm`
-- `/feeds/:feedId`
+- `/:feedId`
   - `FeedShow`
-- `/feeds/:feedId/edit`
+- `/:feedId/edit`
   - `FeedForm`
