@@ -7,22 +7,22 @@
         imgUrl: "https://something1.jpg",
         body: "something about picture1",
         authorId: 11,
-        commented: [2]
+        commentIds: [2]
       },
       2: {
         id: 2,
         imgUrl: "https://something2.jpg",
         body: "another about picture2",
         authorId: 25
-        commented: [1, 3],
-        liked: [1, 2]
+        commentIds: [1, 3],
+        likerIds: [11, 25]
       },
       3: {
         id: 3,
         imgUrl: "https://something3.jpg",
         body: "just random stuff",
         authorId: 11,
-        liked: [3]
+        likerIds: [25]
       }
     },
     users: {
@@ -30,26 +30,26 @@
         id: 11,
         username: "user01albert",
         email: "user01email@email.com",
-        authoredFeeds: [1, 3],
+        authoredFeedIds: [1, 3],
         profilePic: "https://user02picture.jpg",
-        followers: [25],
-        followed: [25]        
+        followerIds: [25],
+        followedUserIds: [25]        
       },
       25: {
         id: 25,
         username: "user02mary",
         email: "user02email@email.com",
-        authoredFeeds: [2],
+        authoredFeedIds: [2],
         profilePic: "https://user02picture.jpg",
-        followers: [11],
-        followed: [11]
+        followerIds: [11],
+        followedUserIds: [11]
       }
     },
     comments: {
       1: {
         id: 1,
         body: "stuff about feed2",
-        liked: [4]
+        likerIds: [25]
       },
       2: {
         id: 2,
@@ -58,24 +58,6 @@
       3: {
         id: 3,
         body: "other stuff about feed2"
-      }
-    }
-    likes: {
-      1: {
-        likerId: 11,
-        feedId: 2
-      },
-      2: {
-        likerId: 25,
-        feedId: 2
-      },
-      3: {
-        likerId: 25,
-        feedId: 3
-      },
-      4: {
-        likerId: 25,
-        commentId: 1
       }
     }
   },
