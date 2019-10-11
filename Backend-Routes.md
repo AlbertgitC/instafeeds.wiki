@@ -27,3 +27,8 @@
 * `DELETE /api/feeds/:feed_id/likes` - unlike a feed
 * `POST /api/comments/:comment_id/likes` - like a comment
 * `DELETE /api/comments/:comment_id/likes` - unlike a comment
+### `follows`
+* `GET /api/users/:user_id/followers` - returns user's followers
+* `GET /api/users/:user_id/following` - returns user's following
+* `POST /api/users/:user_id/follows` - follows an user
+* `DELETE /api/users/:user_id/follows` - unfollows an user
